@@ -1,5 +1,6 @@
 out
 *.so
+!prtouch*.so
 *.pyc
 .config
 .config.old
