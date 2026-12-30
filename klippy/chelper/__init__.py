@@ -11,8 +11,9 @@ import cffi
 # c_helper.so compiling
 ######################################################################
 
-GCC_CMD = "gcc"
+GCC_CMD = "mipsel-linux-gnu-gcc"
 COMPILE_ARGS = ("-Wall -g -O2 -shared -fPIC"
+                " -mips32r5 -mnan=2008 -mhard-float -mfp64 "
                 " -flto -fwhole-program -fno-use-linker-plugin"
                 " -o %s %s")
 SSE_FLAGS = "-mfpmath=sse -msse2"
